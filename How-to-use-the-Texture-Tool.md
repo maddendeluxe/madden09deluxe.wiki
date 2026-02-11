@@ -52,7 +52,7 @@ Both modes will:
 - Preserve your disabled textures (dash-prefixed files)
 - Never touch your `user-customs` folder
 
-<img src="assets/screenshot-sync.jpg" alt="Screenshot of post-install sync screen." width="400">
+<img src="https://github.com/maddendeluxe/maddendeluxe-textures-downloader-v2/blob/main/assets/screenshot-sync.jpg" alt="Screenshot of post-install sync screen." width="400">
 
 ### Post-Sync Verification <a name="introduction--verification">
 
