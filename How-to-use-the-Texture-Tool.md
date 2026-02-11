@@ -58,7 +58,7 @@ Both modes will:
 
 After every sync, the app performs a quick file count verification to ensure your local installation matches the repository. If a mismatch is detected, you'll be prompted to run a Full Sync to resolve discrepancies.
 
-<img src="assets/screenshot-verification.png" alt="Screenshot of post-sync verification." width="400">
+<img src="https://github.com/maddendeluxe/maddendeluxe-textures-downloader-v2/blob/main/assets/screenshot-verification.png" alt="Screenshot of post-sync verification." width="400">
 
 ---
 
@@ -127,7 +127,7 @@ The installer uses Git sparse checkout to efficiently download only the texture 
 xcode-select --install
 ```
 
-<img src="assets/screenshot-installdone.png" alt="Screenshot of installation complete screen." width="400">
+<img src="https://github.com/maddendeluxe/maddendeluxe-textures-downloader-v2/blob/main/assets/screenshot-installdone.png" alt="Screenshot of installation complete screen." width="400">
 
 ### Updating and Syncing <a name="usage--sync">
 
@@ -138,11 +138,11 @@ xcode-select --install
    - **Full Sync**: Compares all files, slower but thorough (use occasionally or when troubleshooting)
 4. Click **Run Sync**
 
-<img src="assets/screenshot-syncmodes.jpg" alt="Screenshot of sync mode options." width="400">
+<img src="https://github.com/maddendeluxe/maddendeluxe-textures-downloader-v2/blob/main/assets/screenshot-syncmodes.jpg" alt="Screenshot of sync mode options." width="400">
 
 **Warning Dialogs**: When running a Full Sync, if files will be replaced or deleted, you'll see a warning dialog listing the affected files. This gives you a chance to back up any custom textures to the `user-customs` folder before proceeding.
 
-<img src="assets/screenshot-warning.png" alt="Screenshot of file deletion warning." width="400">
+<img src="https://github.com/maddendeluxe/maddendeluxe-textures-downloader-v2/blob/main/assets/screenshot-warning.png" alt="Screenshot of file deletion warning." width="400">
 
 #### GitHub API Token (Required for Sync)
 
@@ -155,7 +155,7 @@ A GitHub Personal Access Token is required for the sync features. Here's how to 
 5. Click "Generate Token" and copy it
 6. Paste the token into the app's GitHub API Token field and click Save.
 
-<img src="assets/screenshot-apikey.jpg" alt="Screenshot of github api screen." width="400">
+<img src="https://github.com/maddendeluxe/maddendeluxe-textures-downloader-v2/blob/main/assets/screenshot-apikey.jpg" alt="Screenshot of github api screen." width="400">
 
 ---
 
