@@ -1,1 +1,1 @@
-Welcome to the madden09deluxe wiki!
+Welcome to the information wiki for Madden 09 Deluxe! We have a few pages to use for resources to install your mod. Please check out the page on the right for more.
