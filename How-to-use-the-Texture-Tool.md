@@ -35,7 +35,7 @@ For users of a PS2 mod that requires a massive folder of replacement textures, d
 
 The **First Time Setup** uses Git sparse checkout to efficiently download only the texture files you need (not the entire repository). This is faster and more reliable than downloading a massive zip file, which can fail or become corrupted. The installer automatically places textures in the correct location within your emulator's textures folder.
 
-<img src="assets/screenshot-install.jpg" alt="Screenshot of first time install screen." width="400">
+<img src="https://github.com/maddendeluxe/maddendeluxe-textures-downloader-v2/blob/main/assets/screenshot-install.jpg" alt="Screenshot of first time install screen." width="400">
 
 ### Mod Updater <a name="introduction--updater">
 
