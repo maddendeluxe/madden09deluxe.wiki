@@ -1,1 +1,0 @@
-Next step: [PCSX2 Recommended Settings](https://github.com/maddendeluxe/madden09deluxe/wiki/4.-Recommended-PCSX2-Settings)
