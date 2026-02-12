@@ -3,7 +3,7 @@
 Files to download: M09Deluxe.Installer.Tool.[version]-beta.zip
 
 
-<img width="217" height="70" alt="image" src="https://github.com/user-attachments/assets/b2bbdadf-ab72-42bc-a324-fe531e5ce048" />
+<img width="300" height="100" alt="image" src="https://github.com/user-attachments/assets/b2bbdadf-ab72-42bc-a324-fe531e5ce048" />
 
 
 1. Download the installer tool (it comes with the modified files)
