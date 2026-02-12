@@ -10,7 +10,7 @@ Files to download: M09Deluxe.Installer.Tool.[version]-beta.zip
 
 2. Extract the zip file
 
-<img width="1218" height="136" alt="image" src="https://github.com/user-attachments/assets/d404997b-03b7-4a35-83c2-9365f86bb9b1" />
+<img width="724" height="168" alt="image" src="https://github.com/user-attachments/assets/63123c06-6b0f-4965-a51a-8bdb659367a5" />
 
 3. Place your Madden 09 ISO to where you extracted the zip
 
