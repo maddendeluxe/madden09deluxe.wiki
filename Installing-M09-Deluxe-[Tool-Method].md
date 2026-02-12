@@ -3,12 +3,27 @@
 Files to download: M09Deluxe.Installer.Tool.[version]-beta.zip
 
 
+1. Download the installer tool (it comes with the modified files inside)
+
 <img width="300" height="100" alt="image" src="https://github.com/user-attachments/assets/b2bbdadf-ab72-42bc-a324-fe531e5ce048" />
 
 
-1. Download the installer tool (it comes with the modified files)
-2. Place your Madden 09 copy into where you extracted the zip
+2. Extract the zip file
+
+<img width="1218" height="136" alt="image" src="https://github.com/user-attachments/assets/d404997b-03b7-4a35-83c2-9365f86bb9b1" />
+
+3. Place your Madden 09 ISO to where you extracted the zip
+
+<img width="985" height="517" alt="image" src="https://github.com/user-attachments/assets/33bed5ff-513a-4cda-a088-a5e9fc49bf75" />
+
+
 3. Run START.BAT
-4. You will see a new file called "Madden 09 Deluxe". This is the game file you'll need to run.
+
+
+4. You will see a new file called "MADDEN09DELUXE". This is the game file you'll need to run.
+
+<img width="820" height="443" alt="image" src="https://github.com/user-attachments/assets/024d403a-05f9-453c-bf2c-6128055abc7b" />
+
+
 5. Set up your textures with the new texture tool.
 6. Download the .ps2 file and move it to your Memory Card folder (Check PCSX2 settings for where yours is stored)
