@@ -25,5 +25,8 @@ Files to download: M09Deluxe.Installer.Tool.[version]-beta.zip
 <img width="820" height="443" alt="image" src="https://github.com/user-attachments/assets/024d403a-05f9-453c-bf2c-6128055abc7b" />
 
 
-5. Set up your textures with the new texture tool.
-6. Download the .ps2 file and move it to your Memory Card folder (Check PCSX2 settings for where yours is stored)
+Next Step: Adding textures to your game
+
+[Texture Downloader Tool Guide](https://github.com/maddendeluxe/madden09deluxe/wiki/Setting-Up-Texture-Downloader-Tool)
+
+Manual Texture Download Guide
